@@ -1,0 +1,3 @@
+<div class="col-md-9"><label class="form-label" for="title">Title</label><input class="form-control" id="title" name="title" maxlength="150" value="{{ old('title', $course?->title) }}" required></div>
+<div class="col-md-3"><label class="form-label" for="pass_percent">Pass mark (%)</label><input class="form-control" id="pass_percent" type="number" min="1" max="100" name="pass_percent" value="{{ old('pass_percent', $course->pass_percent ?? 70) }}" required></div>
+<div class="col-12"><label class="form-label" for="summary">Summary</label><textarea class="form-control" id="summary" name="summary" rows="2" maxlength="2000" required>{{ old('summary', $course?->summary) }}</textarea></div>
